@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://junhao-319.github.io/flux-video-upscaler-v2-cost-calculator/sitemap.xml
